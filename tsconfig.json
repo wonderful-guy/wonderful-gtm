@@ -14,7 +14,26 @@
     "isolatedModules": true,
     "verbatimModuleSyntax": true,
     "noEmit": true,
-    "types": ["node"]
+    "types": [
+      "node"
+    ],
+    "paths": {
+      "wonderful-gtm": [
+        "./src/index.ts"
+      ],
+      "wonderful-gtm/core": [
+        "./src/core/index.ts"
+      ],
+      "wonderful-gtm/server": [
+        "./src/server.ts"
+      ]
+    }
   },
-  "include": ["src", "test", "example/src", "tsup.config.ts", "vitest.config.ts"]
+  "include": [
+    "src",
+    "test",
+    "example/src",
+    "tsup.config.ts",
+    "vitest.config.ts"
+  ]
 }
